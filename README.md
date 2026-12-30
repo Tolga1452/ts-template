@@ -42,3 +42,13 @@ Update dependencies when you intend to refresh the lockfile:
 ```bash
 bun update
 ```
+
+## Docker
+
+Build and restart the containers:
+
+```bash
+bun docker:restart
+```
+
+The replacement image is built while the current containers keep running. If the build fails, the running containers are not stopped. A successful build recreates the containers, which may briefly interrupt the service.

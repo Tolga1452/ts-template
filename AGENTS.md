@@ -18,7 +18,7 @@ There is no separate build step. Bun runs TypeScript directly. The entrypoint is
 bun docker:build    # Build the image
 bun docker:start    # Start detached
 bun docker:stop     # Stop
-bun docker:restart  # Stop, rebuild, and start
+bun docker:restart  # Build, then recreate the containers
 ```
 
 The Dockerfile uses a multi-stage build with `oven/bun:1-alpine`.
